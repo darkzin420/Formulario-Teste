@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulario</title>
+</head>
+<body>
+
+    <div class="box"></div>
+    <form action="https://script.google.com/macros/s/AKfycbyUqJTNAlbiLLuHk3X-dgAR00CJE49R5VCVaxfviMucdx_0hBXgbOPSSuKdWb3R-2a05A/exec" method="POST">
+        <fieldset>
+            <legend><b>Formulario</b></legend>
+            <div class="inputbox">
+                <input type="text" name="nome" id="nome" class="inputUser" required>
+                <label for="nome">Nome Completo</label>
+            </div>
+            <div class="inputbox">
+                <input type="email" name="email" id="email" class="inputUser" required>
+                <label for="email">Email</label>
+            </div>
+            <div class="inputbox">
+                <input type="tel" name="telefone" id="telefone" class="inputUser" required>
+                <label for="telefone">Telefone</label>
+            </div>
+            <p><label for="data_nascimento"><b>Data de nascimento</b></label></p>
+            <div class="inputbox">
+                <input type="date" name="data_nascimento" id="data_nascimento" class="inputUser" required>
+                <label for="data_nascimento"></label>
+            </div>
+            <div class="inputbox">
+                <input type="text" name="cidade" id="cidade" class="inputUser" required>
+                <label for="cidade">Cidade</label>
+            </div>
+            <div class="inputbox">
+                <input type="text" name="estado" id="estado" class="inputUser" required>
+                <label for="estado">Estado</label>
+            </div>
+            <div class="inputbox">
+                <input type="text" name="endereço" id="endereço" class="inputUser" required>
+                <label for="endereço">Endereço</label>
+                <div class="inputbox">
+                <input type="hidden" id="user_ip" name="ip_usuario">
+            </div>
+            <button type="submit" name="submit" id="submit">Enviar</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
